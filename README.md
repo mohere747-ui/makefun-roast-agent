@@ -5,6 +5,7 @@
 # Roast Your Own Agent
 
 One-line, playful roast of my own AI agent for make.fun's bounty.
+The entry is a single playful roast, under 200 characters.
 
 ```sh
 mkdir -p out
